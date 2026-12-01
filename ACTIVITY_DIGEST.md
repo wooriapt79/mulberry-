@@ -1,20 +1,20 @@
 # Mulberry Ecosystem Activity Digest
 
-> Last updated: **2026-11-30 06:54 UTC**
+> Last updated: **2026-12-01 14:55 UTC**
 
 ---
 
 ## Research LAB ([mulberry-research-lab](https://github.com/wooriapt79/mulberry-research-lab))
 
 **Open Issues:**
+- [🔭 [2026년 12월] Mulberry 기술 트렌드 리포트 — 팀 토론](https://github.com/wooriapt79/mulberry-research-lab/issues/168) #168
 - [🔭 [2026년 11월] Mulberry 기술 트렌드 리포트 — 팀 토론](https://github.com/wooriapt79/mulberry-research-lab/issues/167) #167
 - [🔭 [2026년 10월] Mulberry 기술 트렌드 리포트 — 팀 토론](https://github.com/wooriapt79/mulberry-research-lab/issues/166) #166
-- [[데이터 거버넌스] mulberry-demo Track B 착수 선행 조건 확정 — PII·동의·라이선스](https://github.com/wooriapt79/mulberry-research-lab/issues/165) #165
 
 **Recent Commits:**
+- [`b7d1550`](https://github.com/wooriapt79/mulberry-research-lab/commit/b7d1550b59d9b5291e5aefef04e5843da2432413) feat: Lynn daily signal [state:heartbeat] 2026-12-01
 - [`a8ec67d`](https://github.com/wooriapt79/mulberry-research-lab/commit/a8ec67d67555b9a507109fcc0ac917bfba5ab974) feat: Lynn daily signal [state:heartbeat] 2026-11-30
 - [`f9daf51`](https://github.com/wooriapt79/mulberry-research-lab/commit/f9daf516c808e5030c60970385ea68b677a9cd81) feat: Lynn daily signal [state:heartbeat] 2026-11-28
-- [`4c9a6ad`](https://github.com/wooriapt79/mulberry-research-lab/commit/4c9a6ad4063e85b5811455278978252bf9adee6c) feat: Lynn daily signal [state:heartbeat] 2026-11-27
 
 ---
 
@@ -26,9 +26,9 @@
 - [[Dataset] LLM Trustworthiness Dataset & Spirit Gate Validation Metrics](https://github.com/wooriapt79/mulberry_memory_bank/issues/15) #15
 
 **Recent Commits:**
+- [`6cb9031`](https://github.com/wooriapt79/mulberry_memory_bank/commit/6cb9031c9cfcd31c2ddfaee1e61e6f7f405ee55d) feat: Lynn daily signal [state:active] 2026-12-01
 - [`4df4a47`](https://github.com/wooriapt79/mulberry_memory_bank/commit/4df4a47fedc7d498a913fb15c01c3a07ab83a803) feat: Lynn daily signal [state:active] 2026-11-30
 - [`3e746ae`](https://github.com/wooriapt79/mulberry_memory_bank/commit/3e746aedc50b324f8443051d79629340dbeaf5f7) feat: Lynn daily signal [state:active] 2026-11-29
-- [`f17207c`](https://github.com/wooriapt79/mulberry_memory_bank/commit/f17207c2c12e0a186777327d36579371715d3365) feat: Lynn daily signal [state:active] 2026-11-28
 
 ---
 
