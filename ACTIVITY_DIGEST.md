@@ -1,6 +1,6 @@
 # Mulberry Ecosystem Activity Digest
 
-> Last updated: **2026-12-26 04:59 UTC**
+> Last updated: **2026-12-27 04:49 UTC**
 
 ---
 
@@ -12,9 +12,9 @@
 - [🔭 [2026년 11월] Mulberry 기술 트렌드 리포트 — 팀 토론](https://github.com/wooriapt79/mulberry-research-lab/issues/167) #167
 
 **Recent Commits:**
+- [`f4b9651`](https://github.com/wooriapt79/mulberry-research-lab/commit/f4b9651428b54a3d6c979036de6293561a0bc3e7) feat: Lynn daily signal [state:heartbeat] 2026-12-27
 - [`918f23f`](https://github.com/wooriapt79/mulberry-research-lab/commit/918f23fa8b09897433c27b76ac36bc393e2461f6) feat: Lynn daily signal [state:heartbeat] 2026-12-26
 - [`1ce080c`](https://github.com/wooriapt79/mulberry-research-lab/commit/1ce080cb72baffdf83fe2c39e76d292320731513) feat: Lynn daily signal [state:heartbeat] 2026-12-25
-- [`ac09035`](https://github.com/wooriapt79/mulberry-research-lab/commit/ac09035f415dfaa34523ba13804e12894c117e09) feat: Lynn daily signal [state:heartbeat] 2026-12-24
 
 ---
 
@@ -26,9 +26,9 @@
 - [[Dataset] LLM Trustworthiness Dataset & Spirit Gate Validation Metrics](https://github.com/wooriapt79/mulberry_memory_bank/issues/15) #15
 
 **Recent Commits:**
+- [`5dc7c5f`](https://github.com/wooriapt79/mulberry_memory_bank/commit/5dc7c5f40023149121142676289dbdc1c47b3548) feat: Lynn daily signal [state:active] 2026-12-27
 - [`8004045`](https://github.com/wooriapt79/mulberry_memory_bank/commit/8004045b4a2f91036a0ec4bd36cc16bfe8ff1a70) feat: Lynn daily signal [state:active] 2026-12-26
 - [`affcad2`](https://github.com/wooriapt79/mulberry_memory_bank/commit/affcad248a5339883a4b006f677d5119ab4c864c) feat: Lynn daily signal [state:active] 2026-12-25
-- [`15e04c7`](https://github.com/wooriapt79/mulberry_memory_bank/commit/15e04c736a19a3b02ea165a79ac9de969554a1b2) feat: Lynn daily signal [state:active] 2026-12-24
 
 ---
 
